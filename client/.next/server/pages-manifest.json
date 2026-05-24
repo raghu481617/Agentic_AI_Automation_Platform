@@ -1,0 +1,9 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/workflows/[id]": "pages/workflows/[id].js",
+  "/integrations": "pages/integrations.js",
+  "/executions": "pages/executions.js",
+  "/workflows/builder": "pages/workflows/builder.js"
+}

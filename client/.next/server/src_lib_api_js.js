@@ -1,0 +1,25 @@
+"use strict";
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+exports.id = "src_lib_api_js";
+exports.ids = ["src_lib_api_js"];
+exports.modules = {
+
+/***/ "./src/lib/api.js":
+/*!************************!*\
+  !*** ./src/lib/api.js ***!
+  \************************/
+/***/ ((module, __webpack_exports__, __webpack_require__) => {
+
+eval("__webpack_require__.a(module, async (__webpack_handle_async_dependencies__, __webpack_async_result__) => { try {\n__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\n/* harmony import */ var axios__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! axios */ \"axios\");\n/* harmony import */ var _state_useAuthStore__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../state/useAuthStore */ \"./src/state/useAuthStore.js\");\nvar __webpack_async_dependencies__ = __webpack_handle_async_dependencies__([axios__WEBPACK_IMPORTED_MODULE_0__, _state_useAuthStore__WEBPACK_IMPORTED_MODULE_1__]);\n([axios__WEBPACK_IMPORTED_MODULE_0__, _state_useAuthStore__WEBPACK_IMPORTED_MODULE_1__] = __webpack_async_dependencies__.then ? (await __webpack_async_dependencies__)() : __webpack_async_dependencies__);\n\n\nconst api = axios__WEBPACK_IMPORTED_MODULE_0__[\"default\"].create({\n    baseURL: \"http://localhost:4000\" || 0\n});\n// attach token from localStorage on each request\napi.interceptors.request.use((cfg)=>{\n    if (false) {}\n    return cfg;\n});\napi.interceptors.response.use((response)=>response, (error)=>{\n    if (false) {}\n    return Promise.reject(error);\n});\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (api);\n\n__webpack_async_result__();\n} catch(e) { __webpack_async_result__(e); } });//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiLi9zcmMvbGliL2FwaS5qcyIsIm1hcHBpbmdzIjoiOzs7Ozs7Ozs7QUFBeUI7QUFDMkI7QUFFcEQsTUFBTUUsTUFBTUYsb0RBQVksQ0FBQztJQUFFSSxTQUFTQyx1QkFBZ0MsSUFBSTtBQUF3QjtBQUVoRyxpREFBaUQ7QUFDakRILElBQUlNLFlBQVksQ0FBQ0MsT0FBTyxDQUFDQyxHQUFHLENBQUMsQ0FBQ0M7SUFDNUIsSUFBSSxLQUFrQixFQUFhLEVBR2xDO0lBQ0QsT0FBT0E7QUFDVDtBQUVBVCxJQUFJTSxZQUFZLENBQUNVLFFBQVEsQ0FBQ1IsR0FBRyxDQUMzQixDQUFDUSxXQUFhQSxVQUNkLENBQUNDO0lBQ0MsSUFBSSxLQUFnRSxFQUFFLEVBS3JFO0lBQ0QsT0FBT08sUUFBUUMsTUFBTSxDQUFDUjtBQUN4QjtBQUdGLGlFQUFlakIsR0FBR0EsRUFBQSIsInNvdXJjZXMiOlsid2VicGFjazovL2FnZW50Zmxvdy1jbGllbnQvLi9zcmMvbGliL2FwaS5qcz9mY2ZiIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCBheGlvcyBmcm9tICdheGlvcydcclxuaW1wb3J0IHsgdXNlQXV0aFN0b3JlIH0gZnJvbSAnLi4vc3RhdGUvdXNlQXV0aFN0b3JlJ1xyXG5cclxuY29uc3QgYXBpID0gYXhpb3MuY3JlYXRlKHsgYmFzZVVSTDogcHJvY2Vzcy5lbnYuTkVYVF9QVUJMSUNfQVBJX0JBU0UgfHwgJ2h0dHA6Ly9sb2NhbGhvc3Q6NDAwMCcgfSlcclxuXHJcbi8vIGF0dGFjaCB0b2tlbiBmcm9tIGxvY2FsU3RvcmFnZSBvbiBlYWNoIHJlcXVlc3RcclxuYXBpLmludGVyY2VwdG9ycy5yZXF1ZXN0LnVzZSgoY2ZnKSA9PiB7XHJcbiAgaWYgKHR5cGVvZiB3aW5kb3cgIT09ICd1bmRlZmluZWQnKSB7XHJcbiAgICBjb25zdCB0b2tlbiA9IHVzZUF1dGhTdG9yZS5nZXRTdGF0ZSgpLnRva2VuIHx8IGxvY2FsU3RvcmFnZS5nZXRJdGVtKCdhZl90b2tlbicpXHJcbiAgICBpZiAodG9rZW4pIGNmZy5oZWFkZXJzID0geyAuLi4oY2ZnLmhlYWRlcnMgfHwge30pLCBBdXRob3JpemF0aW9uOiBgQmVhcmVyICR7dG9rZW59YCB9XHJcbiAgfVxyXG4gIHJldHVybiBjZmdcclxufSlcclxuXHJcbmFwaS5pbnRlcmNlcHRvcnMucmVzcG9uc2UudXNlKFxyXG4gIChyZXNwb25zZSkgPT4gcmVzcG9uc2UsXHJcbiAgKGVycm9yKSA9PiB7XHJcbiAgICBpZiAodHlwZW9mIHdpbmRvdyAhPT0gJ3VuZGVmaW5lZCcgJiYgZXJyb3I/LnJlc3BvbnNlPy5zdGF0dXMgPT09IDQwMSkge1xyXG4gICAgICB1c2VBdXRoU3RvcmUuZ2V0U3RhdGUoKS5jbGVhckF1dGgoKVxyXG4gICAgICBpZiAod2luZG93LmxvY2F0aW9uLnBhdGhuYW1lICE9PSAnL2xvZ2luJykge1xyXG4gICAgICAgIHdpbmRvdy5sb2NhdGlvbi5ocmVmID0gJy9sb2dpbidcclxuICAgICAgfVxyXG4gICAgfVxyXG4gICAgcmV0dXJuIFByb21pc2UucmVqZWN0KGVycm9yKVxyXG4gIH1cclxuKVxyXG5cclxuZXhwb3J0IGRlZmF1bHQgYXBpXHJcbiJdLCJuYW1lcyI6WyJheGlvcyIsInVzZUF1dGhTdG9yZSIsImFwaSIsImNyZWF0ZSIsImJhc2VVUkwiLCJwcm9jZXNzIiwiZW52IiwiTkVYVF9QVUJMSUNfQVBJX0JBU0UiLCJpbnRlcmNlcHRvcnMiLCJyZXF1ZXN0IiwidXNlIiwiY2ZnIiwidG9rZW4iLCJnZXRTdGF0ZSIsImxvY2FsU3RvcmFnZSIsImdldEl0ZW0iLCJoZWFkZXJzIiwiQXV0aG9yaXphdGlvbiIsInJlc3BvbnNlIiwiZXJyb3IiLCJzdGF0dXMiLCJjbGVhckF1dGgiLCJ3aW5kb3ciLCJsb2NhdGlvbiIsInBhdGhuYW1lIiwiaHJlZiIsIlByb21pc2UiLCJyZWplY3QiXSwic291cmNlUm9vdCI6IiJ9\n//# sourceURL=webpack-internal:///./src/lib/api.js\n");
+
+/***/ })
+
+};
+;
